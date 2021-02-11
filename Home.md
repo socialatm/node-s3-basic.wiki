@@ -36,7 +36,9 @@ region=YOUR S3 REGION GOES HERE
 
 ## Adding these to your project
  At the top of your page add:
- `const foo = require("filename");`
+ ```js
+const foo = require("filename");
+```
 
 ## Passing arrays
 If you one to pass more than one Object or Bucket to a function do it like this:
