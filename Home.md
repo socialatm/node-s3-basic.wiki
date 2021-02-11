@@ -21,7 +21,7 @@ Add your amazon S3 variables here.
 
 ## Features
 
- * Upload Buckets.
+ * Create Buckets.
  * List Buckets.
  * Delete Buckets.
 
@@ -30,9 +30,11 @@ Add your amazon S3 variables here.
  * Download Objects.
  * Delete Objects.
 
-## Adding these to your project
+### Adding these to your project
+ At the top of your page add:
+ `const foo = require("filename");`
 
-### Create a client
+### Passing arrays
 
 ```js
 var s3 = require('s3');
