@@ -26,16 +26,9 @@ Add your amazon S3 variables here.
  * Delete Buckets.
 
  * Upload Objects.
- * Progress reporting.
- * Supports files of any size (up to S3's maximum 5 TB object size limit).
- * Uploads large files quickly using parallel multipart uploads.
- * Uses heuristics to compute multipart ETags client-side to avoid uploading
-   or downloading files unnecessarily.
- * Automatically provide Content-Type for uploads based on file extension.
- * Support third-party S3-compatible platform services like Ceph
-
-See also the companion CLI tool which is meant to be a drop-in replacement for
-s3cmd: [s3-cli](https://github.com/andrewrk/node-s3-cli).
+ * List Objects.
+ * Download Objects.
+ * Delete Objects.
 
 ## Synopsis
 
