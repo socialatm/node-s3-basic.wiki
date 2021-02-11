@@ -71,6 +71,15 @@ run it from the command line:
 
 `node s3_deletebucket.js`
 
+**s3_uploadobject.js**
+
+On lines 15 & 16 set your variables:
+
+```js
+var bucket= "name of your Bucket goes here";
+var file = "path to your file/filename goes here";
+```
+
 
 
 
