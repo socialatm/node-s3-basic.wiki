@@ -32,11 +32,11 @@ region=YOUR S3 REGION GOES HERE
  * Download Objects.
  * Delete Objects.
 
-### Adding these to your project
+## Adding these to your project
  At the top of your page add:
  `const foo = require("filename");`
 
-### Passing arrays
+## Passing arrays
 If you one to pass more than one Object or Bucket to a function do it like this:
 
 ```js
@@ -45,7 +45,7 @@ var bucket= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];
 var object= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];
 ```
 
-### Set your variables and run it.
+## Set your variables and run it.
 
 **s3_createbucket.js**
 
@@ -109,6 +109,17 @@ Run it from the command line:
 ```js
 node s3_listobjects.js
 ```
+**s3_downloadobject.js**
+On lines 16 & 17 set your variables:
+```js
+var bucket= "name of the Bucket you're downloading from goes here";
+var key = 'name of the object you're downloading goes here';
+```
+Run it from the command line:
+```js
+node s3_downloadobject.js
+```
+
 
 
 
