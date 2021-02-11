@@ -41,26 +41,25 @@ If you one to pass more than one Object or Bucket to a function do it like this:
 
  `var object= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];`
 
-```js
-var s3 = require('s3');
+### Set your variables and run it.
 
-var client = s3.createClient({
-  maxAsyncS3: 20,     // this is the default
-  s3RetryCount: 3,    // this is the default
-  s3RetryDelay: 1000, // this is the default
-  multipartUploadThreshold: 20971520, // this is the default (20 MB)
-  multipartUploadSize: 15728640, // this is the default (15 MB)
-  s3Options: {
-    accessKeyId: "your s3 key",
-    secretAccessKey: "your s3 secret",
-    region: "your region",
-    // endpoint: 's3.yourdomain.com',
-    // sslEnabled: false
-    // any other options are passed to new AWS.S3()
-    // See: http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/Config.html#constructor-property
-  },
-});
-```
+**s3_createbucket.js**
+
+on line 15 set the name of the Bucket you want to create:
+
+`var bucket= "name of your Bucket goes here";`
+
+run it from the command line:
+
+`node s3_createbucket.js`
+
+**s3_listbuckets.js**
+
+
+
+
+
+
 
 ### Create a client from existing AWS.S3 object
 
