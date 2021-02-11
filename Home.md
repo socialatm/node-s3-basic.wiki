@@ -55,6 +55,12 @@ run it from the command line:
 
 **s3_listbuckets.js**
 
+No variables to set.
+
+Run it from the command line:
+
+`node s3_listbuckets.js`
+
 
 
 
