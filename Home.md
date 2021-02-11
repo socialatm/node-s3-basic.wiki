@@ -1,6 +1,4 @@
-# High Level Amazon S3 Client
-
-Fork from https://github.com/andrewrk/node-s3-client
+An Amazon S3 client for uploading and downloading files 
 
 ## Installation
 
