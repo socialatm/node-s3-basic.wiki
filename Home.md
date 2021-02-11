@@ -35,6 +35,11 @@ Add your amazon S3 variables here.
  `const foo = require("filename");`
 
 ### Passing arrays
+If you one to pass more than one Object or Bucket to a function do it like this:
+
+ `var bucket= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];`
+
+ `var object= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];`
 
 ```js
 var s3 = require('s3');
