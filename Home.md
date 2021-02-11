@@ -63,6 +63,14 @@ Run it from the command line:
 
 **s3_deletebucket.js**
 
+on line 15 set the name of the Bucket you want to create:
+
+`var bucket= "name of your Bucket goes here";`
+
+run it from the command line:
+
+`node s3_deletebucket.js`
+
 
 
 
