@@ -79,6 +79,11 @@ On lines 15 & 16 set your variables:
 var bucket= "name of your Bucket goes here";
 var file = "path to your file/filename goes here";
 ```
+Run it from the command line:
+
+```js 
+node s3_uploadobject.js
+```
 
 
 
