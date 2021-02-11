@@ -30,7 +30,7 @@ Add your amazon S3 variables here.
  * Download Objects.
  * Delete Objects.
 
-## Synopsis
+## Adding these to your project
 
 ### Create a client
 
