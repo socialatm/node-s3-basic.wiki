@@ -73,7 +73,7 @@ node s3_listbuckets.js
 
 **s3_deletebucket.js**
 
-on line 15 set the name of the Bucket you want to create:
+on line 15 set the name of the Bucket you want to delete:
 
 ```js
 var bucket= "name of your Bucket goes here";
@@ -98,6 +98,17 @@ Run it from the command line:
 ```js 
 node s3_uploadobject.js
 ```
+**s3_listobjects.js**
+
+On line 15 set the name of the Bucket you're listing from:
+
+```js
+var bucket= "name of your Bucket goes here";
+```
+Run it from the command line:
+```js
+node s3_listobjects.js
+```
 
 
 
@@ -107,16 +118,6 @@ node s3_uploadobject.js
 
 
 
-
-## Tips
-
- * Consider increasing the socket pool size in the `http` and `https` global
-   agents. This will improve bandwidth when using `uploadDir` and `downloadDir`
-   functions. For example:
-
-   ```js
-   http.globalAgent.maxSockets = https.globalAgent.maxSockets = 20;
-   ```
 
 ## API Documentation
 
