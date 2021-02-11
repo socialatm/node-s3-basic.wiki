@@ -61,6 +61,8 @@ Run it from the command line:
 
 `node s3_listbuckets.js`
 
+**s3_deletebucket.js**
+
 
 
 
