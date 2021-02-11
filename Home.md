@@ -2,7 +2,9 @@ An Amazon S3 client for uploading and downloading files
 
 ## Installation
 
-`npm install @auth0/s3 --save`
+`npm install`
+
+open the `.env.example` file
 
 ## Features
 
