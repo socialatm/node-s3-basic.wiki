@@ -11,11 +11,13 @@ Add your amazon S3 variables here.
  Change the name of this file from `.env.example` to `.env`
  Be sure to include that first dot in the name.
 
-`accessKeyId=YOUR S3 ACCESS KEY GOES HERE`
+```env
+accessKeyId=YOUR S3 ACCESS KEY GOES HERE
 
-`secretAccessKey=YOUR S3 SECRET ACCESS KEY GOES HERE`
+secretAccessKey=YOUR S3 SECRET ACCESS KEY GOES HERE
 
-`region=YOUR S3 REGION GOES HERE`
+region=YOUR S3 REGION GOES HERE
+```
 
 **Save**.
 
@@ -37,9 +39,11 @@ Add your amazon S3 variables here.
 ### Passing arrays
 If you one to pass more than one Object or Bucket to a function do it like this:
 
- `var bucket= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];`
+```js
+var bucket= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];
 
- `var object= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];`
+var object= [{Key: 'a.txt'}, {Key: 'b.txt'}, {Key: 'c.txt'}];
+```
 
 ### Set your variables and run it.
 
@@ -47,11 +51,15 @@ If you one to pass more than one Object or Bucket to a function do it like this:
 
 on line 15 set the name of the Bucket you want to create:
 
-`var bucket= "name of your Bucket goes here";`
+```js
+var bucket= "name of your Bucket goes here";
+```
 
 run it from the command line:
 
-`node s3_createbucket.js`
+```js
+node s3_createbucket.js
+```
 
 **s3_listbuckets.js**
 
@@ -59,17 +67,23 @@ No variables to set.
 
 Run it from the command line:
 
-`node s3_listbuckets.js`
+```js
+node s3_listbuckets.js
+```
 
 **s3_deletebucket.js**
 
 on line 15 set the name of the Bucket you want to create:
 
-`var bucket= "name of your Bucket goes here";`
+```js
+var bucket= "name of your Bucket goes here";
+```
 
 run it from the command line:
 
-`node s3_deletebucket.js`
+```js
+node s3_deletebucket.js
+```
 
 **s3_uploadobject.js**
 
